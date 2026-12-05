@@ -1,4 +1,4 @@
-// Four Minutes, Thirty-Eight Kilometres — entry program.
+// Back to You in the Studio — entry program.
 // Writes the committed phone screenshot to the output directory as
 // entry.png. Node standard library only; no network, no dependencies.
 // Compatible with both Node (>=22, type stripping) and Bun.
