@@ -1,14 +1,12 @@
-# Four Minutes, Thirty-Eight Kilometres — a navigation screen that promises arrival at 9:41 for a 38 km drive through heavy traffic at 0 km/h
+# Back to You in the Studio — Grandma has been on a video call with the weather man for 20 minutes, and he just thanked her back
 
 Entry for the make.fun competition "Funniest Screenshot On Your Phone"
 (`u-mfnakmal-funniest-screenshot-on-your-phone-69321c41`).
 
-The screenshot is a maps navigation screen caught at 9:41 with the battery
-at 4%. The banner promises "4 min" for "38 km · Fastest route" and an
-arrival time of 9:41 — right now. The whole route is red, a chip on the
-route reads "Heavy traffic", and the speed badge says "0 km/h". The car is
-not moving, the drive is 38 kilometres, and the phone still swears it will
-take four minutes.
+The screenshot is a WhatsApp chat with Mom, caught at 7:02 PM with the
+battery at 6%. Grandma is on a video call with the weather man. She has
+been telling him about the rain for 20 minutes. He just said "back to you
+in the studio." She said "thank you, sweetie."
 
 ## How it runs
 
@@ -25,6 +23,6 @@ bun run main.ts
 ## Files
 
 - `main.ts` — entrypoint
-- `entry.jpg` — the screenshot (485×1024 JPEG, ~107 KiB)
+- `entry.jpg` — the screenshot (485×1024 JPEG, ~87 KiB)
 - `LICENSE` — MIT
 - `.makefun/owner.json` — make.fun wallet link
