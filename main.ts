@@ -1,7 +1,8 @@
-// Back to You in the Studio — entry program.
-// Writes the committed phone screenshot to the output directory as
-// entry.png. Node standard library only; no network, no dependencies.
-// Compatible with both Node (>=22, type stripping) and Bun.
+// Back to You in the Studio — Grandma thanked the weather man back.
+// This tiny runner copies the committed phone screenshot into the
+// output folder as entry.png, using nothing beyond the Node standard
+// library: no network calls, no packages, no surprises. It runs the
+// same under Node 22+ type stripping and under Bun.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
